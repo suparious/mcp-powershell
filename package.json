@@ -1,0 +1,40 @@
+{
+  "name": "powershell-mcp",
+  "version": "1.0.0",
+  "description": "MCP (Model Context Protocol) server for PowerShell command execution with support for both PowerShell 7 and Windows PowerShell 5.1",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "powershell-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "mcp",
+    "powershell",
+    "pwsh",
+    "windows",
+    "shell",
+    "command",
+    "claude",
+    "ai"
+  ],
+  "author": "Shaun Prince",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.5.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YourUsername/mcp-powershell.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YourUsername/mcp-powershell/issues"
+  },
+  "homepage": "https://github.com/YourUsername/mcp-powershell#readme"
+}

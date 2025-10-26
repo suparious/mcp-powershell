@@ -1,0 +1,11 @@
+.git
+.gitignore
+*.md
+!README.md
+node_modules
+.vscode
+.idea
+*.log
+test
+tests
+__tests__
